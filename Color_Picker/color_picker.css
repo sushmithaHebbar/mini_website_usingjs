@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.color-picker-body{
+    background-size: cover;
+    height: 300vh;
+
+    align-items: center;
+}
+.heading {
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+    font-family: Open Sans-Serif;
+}
+
+.btn1 {
+    background-color: #e0e0e0;
+    padding: 25px 10px;
+    border-width: 3px;
+    border-radius: 15px;
+    border-color: black;
+}
+
+.btn2 {
+    background-color: #6fcf97;
+    padding: 25px 10px;
+    border-width: 3px;
+    border-radius: 15px;
+    border-color: black;
+}
+
+.btn3 {
+    background-color: #56ccf2;
+    padding: 25px 10px;
+    border-width: 3px;
+    border-radius: 15px;
+    border-color: black;
+}
+
+.btn4 {
+    background-color: #bb6bd9;
+    padding: 25px 10px;
+    border-width: 3px;
+    border-radius: 15px;
+    border-color: black;
+}
+
+.background {
+    padding: 15px;
+    border-width: 3px;
+    border-radius: 10px;
+    color: #49a6e9;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: black;
+
+}
